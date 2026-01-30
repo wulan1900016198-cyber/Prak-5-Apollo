@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APOLLO - Learn, Build & Showcase</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav class="border-b">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                    <span class="text-white font-bold text-lg">A</span>
+                </div>
+                <span class="text-xl font-bold">APOLLO</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-700 hover:text-blue-600">Home</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600">Features</a>
+                <a href="#" class="text-gray-700 hover:text-blue-600">Sign In</a>
+                <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">Sign Up</a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden" id="menuBtn">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden border-t px-4 py-3 space-y-3" id="mobileMenu">
+            <a href="#" class="block py-2 text-gray-700">Home</a>
+            <a href="#" class="block py-2 text-gray-700">Features</a>
+            <a href="#" class="block py-2 text-gray-700">Sign In</a>
+            <a href="#" class="block py-2 bg-blue-600 text-white text-center rounded-md">Sign Up</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-12 md:py-20">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-10">
+                <!-- Text Content -->
+                <div class="lg:w-1/2">
+                    <h1 class="text-3xl md:text-4xl font-bold mb-4">
+                        LEARN, BUILD, & SHOWCASE<br>
+                        <span class="text-blue-600">ALL IN ONE PLATFORM</span>
+                    </h1>
+                    
+                    <p class="text-gray-600 text-lg mb-8">
+                        APOLLO is the Advanced Programming and Online Learning Laboratory that combines LMS, Project Management, and Portfolio in a seamless ecosystem. Learn new skills, collaborate on real projects, and showcase your achievements—all within one integrated platform.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-8 rounded-md text-center">
+                            Get Started for Free
+                        </a>
+                        <a href="#" class="bg-gray-100 hover:bg-gray-200 text-gray-800 font-medium py-3 px-8 rounded-md border text-center">
+                            Explore Features
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Hero Image -->
+                <div class="lg:w-1/2">
+                    <div class="bg-gradient-to-br from-blue-50 to-gray-50 rounded-2x1 p-6 border">
+                        <div class="bg-white rounded-xl shadow-lg p-4">
+                            <img 
+                                src="assets/images/image.svg" 
+                                alt="APOLLO Platform Dashboard" 
+                                class="w-full h-500 object-cover rounded-lg"
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-12 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-2xl font-bold text-center mb-4">
+                What You'll Get With Apollo
+            </h2>
+            <p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">
+                A powerful ecosystem designed to help you learn faster, build smarter, and showcase better.
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-6 rounded-lg border">
+                    <div class="mb-4">
+                        <h3 class="text-xl font-semibold mb-3">Learning Management System</h3>
+                        <p class="text-gray-600 mb-4">
+                            Manage learning with all-in-one tools, including assignments, quizzes, and real-time feedback.
+                        </p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center">
+                            Learn more about our learning management system
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="bg-white p-6 rounded-lg border">
+                    <div class="mb-4">
+                        <h3 class="text-xl font-semibold mb-3">Project Management</h3>
+                        <p class="text-gray-600 mb-4">
+                            Track your progress with real-time dashboards and task lists.
+                        </p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center">
+                            Learn more about our project management tool
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="bg-white p-6 rounded-lg border">
+                    <div class="mb-4">
+                        <h3 class="text-xl font-semibold mb-3">Portfolio Management</h3>
+                        <p class="text-gray-600 mb-4">
+                            Build a professional portfolio with a built-in asset manager.
+                        </p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium inline-flex items-center">
+                            Learn more about our portfolio management tool
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-blue-600 text-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-10">
+                
+    <!-- CTA Content -->
+                    <div class="lg:w-1/2 text-center lg:text-left">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-6">
+                        Ready to Launch Your Journey?
+                    </h2>
+                    
+                    <p class="text-blue-100 mb-8">
+                        Join Apollo today and experience the all-in-one ecosystem to learn programming, build real projects, and showcase your portfolio.
+                    </p>
+                    
+                    <a href="#" class="inline-block bg-white hover:bg-gray-100 text-blue-600 font-medium py-3 px-10 rounded-md">
+                        Get Started Free
+                    </a>
+                    
+                    <div class="mt-8 grid grid-cols-2 gap-4">
+                        <div class="text-center">
+                            <p class="text-2xl font-bold">100+</p>
+                            <p class="text-blue-200 text-sm">Courses</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-2xl font-bold">50+</p>
+                            <p class="text-blue-200 text-sm">Projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <!-- Logo and Description -->
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-blue-500 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-lg">A</span>
+                        </div>
+                        <span class="text-xl font-bold text-white">APOLLO</span>
+                    </div>
+                    <p class="text-gray-400 max-w-md">
+                        The all-in-one platform for learning programming, building real projects, and showcasing your portfolio.
+                    </p>
+                </div>
+                
+                <!-- Footer Links -->
+                <div class="grid grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-white font-semibold mb-4">Platform</h4>
+                        <div class="space-y-2">
+                            <a href="#" class="block hover:text-white">Home</a>
+                            <a href="#" class="block hover:text-white">Features</a>
+                            <a href="#" class="block hover:text-white">Sign In</a>
+                            <a href="#" class="block hover:text-white">Sign Up</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold mb-4">Legal</h4>
+                        <div class="space-y-2">
+                            <a href="#" class="block hover:text-white">About Us</a>
+                            <a href="#" class="block hover:text-white">Privacy Policy</a>
+                            <a href="#" class="block hover:text-white">Terms of Use</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
+                <p>&copy; 2025 APOLLO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuBtn.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            if (!menuBtn.contains(event.target) && !mobileMenu.contains(event.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
